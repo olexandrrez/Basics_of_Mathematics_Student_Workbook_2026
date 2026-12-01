@@ -17,7 +17,7 @@
 <path class="axis" d="M56.0,270H500.6 M95,403.4V26.399999999999977"/><text x="492.79999999999995" y="263">x</text><text x="102" y="32.20000000000002">y</text>
 <path class="vec" d="M95,270 L173,212" stroke="#bd4a3c" marker-end="url(#a)" /><text x="110.6" y="188.8" fill="#bd4a3c">b₁=(1,1)</text>
 <path class="vec" d="M95,270 L173,328" stroke="#25855a" marker-end="url(#a)" /><text x="180.8" y="351.2" fill="#25855a">b₂=(1,−1)</text>
-<path class="vec" d="M95,270 L407,154" stroke="#1769aa" marker-end="url(#a)" /><text x="336.8" y="133.7" fill="#1769aa">w=(4,2)</text>
+<path class="vec" d="M95,270 L407,154" stroke="#1769aa" marker-end="url(#a)" /><text x="414" y="174" fill="#1769aa">w=(4,2)</text>
 <path class="vec" d="M95,270 L329,96" stroke="#8056a8" marker-end="url(#a)" stroke-dasharray="6 4"/><text x="196.4" y="75.69999999999999" fill="#8056a8">3b₁=(3,3)</text>
-<path class="vec" d="M329,96 L407,154" stroke="#d08a16" marker-end="url(#a)" stroke-dasharray="6 4"/><text x="364.1" y="122.10000000000002" fill="#d08a16">+b₂</text>
+<path class="vec" d="M329,96 L407,154" stroke="#d08a16" marker-end="url(#a)" stroke-dasharray="6 4"/><text x="380" y="116" fill="#d08a16">+b₂</text>
 </svg>

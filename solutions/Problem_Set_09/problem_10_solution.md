@@ -12,7 +12,7 @@ Velocity is the derivative of position, and a particle is at rest when velocity 
 
 Differentiate position:
 $$
-v(t)=s\'(t)=3t^2-12t+9=3(t-1)(t-3)\text{ m/s}.
+v(t)=s'(t)=3t^2-12t+9=3(t-1)(t-3)\text{ m/s}.
 $$
 The particle is at rest when $v(t)=0$, namely at $t=1$ s and $t=3$ s (both satisfy t≥0).
 

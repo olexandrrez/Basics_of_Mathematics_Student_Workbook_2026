@@ -1,16 +1,29 @@
-# Problem 2: Inverse of an Upper-Triangular Matrix
+# Problem 2 — Solution
 
-## Problem
+## 1. Problem Statement
 
 Find the inverse of
 $$A=\begin{pmatrix}1&1&0\\0&1&1\\0&0&1\end{pmatrix}.$$
 Show the row operations or solve $AX=I$.
 
-## Worked Solution
+## 2. Theoretical Background and Concepts
 
-Let the columns of $X$ be solutions to $Ax=e_1$, $Ax=e_2$, and $Ax=e_3$. Since $A$ is upper triangular, back-substitution finds each column.
+The inverse $X=A^{-1}$ satisfies $AX=I$. Column $j$ of $X$ is the solution of $Ax=e_j$, where $e_j$ is the $j$-th column of $I$. A triangular matrix is invertible when all its diagonal entries are nonzero (its determinant is their product), and the systems $Ax=e_j$ are then solved quickly by **back-substitution** (from the last equation upward).
 
-For $Ax=e_1$, the equations give $x_3=0$, $x_2+x_3=0$, and $x_1+x_2=1$, hence the first column is $(1,0,0)^T$. For $Ax=e_2$, they give $x_3=0$, $x_2+x_3=1$, and $x_1+x_2=0$, hence the second column is $(-1,1,0)^T$. For $Ax=e_3$, they give $x_3=1$, $x_2+x_3=0$, and $x_1+x_2=0$, hence the third column is $(1,-1,1)^T$. Therefore
-$$A^{-1}=X=\begin{pmatrix}1&-1&1\\0&1&-1\\0&0&1\end{pmatrix}.$$
+## 3. Detailed Step-by-Step Solution
 
-**Verification.** Multiplying $A$ by this matrix gives diagonal entries $1$ and all off-diagonal entries $0$, so $AA^{-1}=I_3$.
+$\det A=1\cdot1\cdot1=1\neq0$, so $A^{-1}$ exists. For $x=(x_1,x_2,x_3)^T$ the system $Ax=e_j$ reads
+$$x_1+x_2=(e_j)_1,\qquad x_2+x_3=(e_j)_2,\qquad x_3=(e_j)_3.$$
+
+- $e_1=(1,0,0)^T$: $x_3=0$, $x_2=0-x_3=0$, $x_1=1-x_2=1$. Column $(1,0,0)^T$.
+- $e_2=(0,1,0)^T$: $x_3=0$, $x_2=1-0=1$, $x_1=0-1=-1$. Column $(-1,1,0)^T$.
+- $e_3=(0,0,1)^T$: $x_3=1$, $x_2=0-1=-1$, $x_1=0-(-1)=1$. Column $(1,-1,1)^T$.
+
+Therefore
+$$A^{-1}=\boxed{\begin{pmatrix}1&-1&1\\0&1&-1\\0&0&1\end{pmatrix}}.$$
+
+## 4. Verification and Consistency Checks
+
+$$AA^{-1}=\begin{pmatrix}1&1&0\\0&1&1\\0&0&1\end{pmatrix}\begin{pmatrix}1&-1&1\\0&1&-1\\0&0&1\end{pmatrix}
+=\begin{pmatrix}1&-1+1&1-1\\0&1&-1+1\\0&0&1\end{pmatrix}=I_3.$$
+The inverse of an upper-triangular matrix is again upper triangular with reciprocal diagonal entries (here all 1), which matches the result.

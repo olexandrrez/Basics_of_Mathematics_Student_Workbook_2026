@@ -1,17 +1,22 @@
-# Problem 4: A Parallel Line
+# Problem 4 — Solution
 
-## Problem
+## 1. Problem Statement
 
 Find the equation of the line through $P=(4,-3)$ parallel to $5x-2y+7=0$. Give the result in general and slope-intercept forms. Calculate where the new line intersects the $x$-axis.
 
-## Worked Solution
+## 2. Theoretical Background and Concepts
 
-Parallel lines have proportional normal vectors. The given line has normal vector $(5,-2)$, so a parallel line has form $5x-2y+C=0$. Substitute $P=(4,-3)$ to determine $C$:
-$$5(4)-2(-3)+C=0\quad\Longrightarrow\quad26+C=0\quad\Longrightarrow\quad C=-26.$$
-The general equation is $\boxed{5x-2y-26=0}$. Solving for $y$ gives the slope-intercept form
-$$\boxed{y=\frac52x-13}.$$
-At the $x$-axis, $y=0$, so $5x-26=0$ and $x=26/5$.
+In the general form $Ax+By+C=0$, the vector $(A,B)$ is normal to the line. Parallel lines have parallel normals, so every line parallel to $5x-2y+7=0$ can be written as $5x-2y+C=0$ with a different constant $C$; equivalently, parallel lines have equal slopes $m=-A/B$.
 
-**Answer:** the line intersects the $x$-axis at $\boxed{(26/5,0)}$.
+## 3. Detailed Step-by-Step Solution
 
-**Check.** The line passes through $(4,-3)$, and its coefficients of $x$ and $y$ match the original line, confirming parallelism.
+Substitute $P=(4,-3)$ into $5x-2y+C=0$:
+$$5(4)-2(-3)+C=0\ \Longrightarrow\ 26+C=0\ \Longrightarrow\ C=-26.$$
+$$\text{general: }\boxed{5x-2y-26=0},\qquad\text{slope-intercept: }\boxed{y=\tfrac52x-13}.$$
+$x$-axis: $y=0$ gives $5x=26$, i.e. the point $\boxed{\left(\tfrac{26}{5},0\right)}$.
+
+## 4. Verification and Consistency Checks
+
+- $P$: $\tfrac52\cdot4-13=10-13=-3$ ✓.
+- Slopes: original line $y=\tfrac52x+\tfrac72$, new line $y=\tfrac52x-13$; equal slopes, different intercepts, so the lines are parallel and distinct ✓.
+- $x$-intercept: $\tfrac52\cdot\tfrac{26}5-13=13-13=0$ ✓.

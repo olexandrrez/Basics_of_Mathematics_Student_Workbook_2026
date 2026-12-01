@@ -1,23 +1,29 @@
-# Problem 9: Tangent to a Circle
+# Problem 9 — Solution
 
-## Problem
+## 1. Problem Statement
 
 Consider the circle $(x-1)^2+(y+2)^2=25$ and the point $P=(4,2)$. Verify that $P$ lies on the circle and determine its centre. Find the vector from the centre to $P$, then use the fact that the tangent is perpendicular to this radius to derive the tangent-line equation in the form $Ax+By+C=0$. Calculate where the tangent intersects each coordinate axis.
 
-## Worked Solution
+## 2. Theoretical Background and Concepts
 
-The circle is in canonical form, so its centre is $C=(1,-2)$ and its radius is $5$. At $P=(4,2)$,
-$$ (4-1)^2+(2+2)^2=3^2+4^2=25,$$
-so $P$ lies on the circle. The radius vector from the centre to $P$ is
-$$\overrightarrow{CP}=(4-1,2-(-2))=(3,4).$$
-This is a normal vector to the tangent at $P$. Therefore a point $(x,y)$ on the tangent satisfies
-$$ (3,4)\cdot((x,y)-(4,2))=0,$$
-which gives
-$$3(x-4)+4(y-2)=0\quad\Longrightarrow\quad\boxed{3x+4y-20=0}.$$
-At the $x$-axis set $y=0$, giving $x=20/3$. At the $y$-axis set $x=0$, giving $y=5$.
+The tangent to a circle at a point $P$ is perpendicular to the radius $CP$. Therefore $\overrightarrow{CP}$ is a **normal vector** of the tangent, and the tangent is the set of points $X$ with $\overrightarrow{CP}\cdot(X-P)=0$.
+
+## 3. Detailed Step-by-Step Solution
+
+Centre $C=(1,-2)$, radius 5. Check of $P$:
+$$(4-1)^2+(2+2)^2=9+16=25\ \checkmark.$$
+Radius vector:
+$$\overrightarrow{CP}=(4-1,\ 2-(-2))=(3,4).$$
+Tangent:
+$$3(x-4)+4(y-2)=0\ \Longrightarrow\ \boxed{3x+4y-20=0}.$$
+Axis intercepts:
+- $y=0$: $3x=20$, point $\boxed{\left(\tfrac{20}3,0\right)}$;
+- $x=0$: $4y=20$, point $\boxed{(0,5)}$.
 
 ![Radius CP is perpendicular to the tangent at P; axis intercepts are shown](figures/problem_09_tangent.svg)
 
-**Answer:** tangent intercepts $\boxed{(20/3,0)}$ and $\boxed{(0,5)}$.
+## 4. Verification and Consistency Checks
 
-**Check.** The tangent contains $P$ because $3(4)+4(2)-20=0$. Its direction vector $(4,-3)$ is perpendicular to the radius $(3,4)$ because $3(4)+4(-3)=0$.
+- $P$ on the tangent: $12+8-20=0$ ✓.
+- Direction of the tangent $(4,-3)$ is perpendicular to $(3,4)$: $12-12=0$ ✓.
+- Distance from $C$ to the tangent: $\dfrac{|3-8-20|}{\sqrt{9+16}}=\dfrac{25}{5}=5=r$, which confirms tangency ✓.

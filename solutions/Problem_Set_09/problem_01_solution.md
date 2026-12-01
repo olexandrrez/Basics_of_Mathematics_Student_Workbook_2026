@@ -20,7 +20,7 @@ $$
 \frac{f(a+h)-f(a)}h
 =\frac{2ah+h^2+2h}{h}=2a+h+2,\qquad h\ne0.
 $$
-Taking h to zero gives $f\'(a)=2a+2$.
+Taking h to zero gives $f'(a)=2a+2$.
 
 ## 4. Verification and Consistency Checks
 

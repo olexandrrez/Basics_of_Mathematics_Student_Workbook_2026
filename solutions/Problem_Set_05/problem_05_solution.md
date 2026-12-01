@@ -1,16 +1,22 @@
-# Problem 5: Vertex, Focus, and Directrix of a Parabola
+# Problem 5 — Solution
 
-## Problem
+## 1. Problem Statement
 
 Find the vertex, focus, and directrix of
-$$ (y-1)^2=12(x+2).$$
+$$(y-1)^2=12(x+2).$$
 
-## Worked Solution
+## 2. Theoretical Background and Concepts
 
-The standard right-opening form is $(y-k)^2=4p(x-h)$. Matching terms gives $h=-2$, $k=1$, and $4p=12$, so $p=3$. Since $p>0$, the parabola opens to the right.
+The parabola $(y-k)^2=4p(x-h)$ has vertex $(h,k)$ and a horizontal axis $y=k$. For $p>0$ it opens to the right, the focus is $(h+p,k)$ and the directrix is $x=h-p$. Every point of the parabola is equidistant from the focus and the directrix.
 
-The vertex is $(h,k)=(-2,1)$. The focus is $p$ units to the right, $(h+p,k)=(1,1)$, and the directrix is $p$ units to the left, $x=h-p=-5$.
+## 3. Detailed Step-by-Step Solution
 
-**Answer:** vertex $\boxed{(-2,1)}$, focus $\boxed{(1,1)}$, directrix $\boxed{x=-5}$.
+Matching: $h=-2$, $k=1$, $4p=12\Rightarrow p=3>0$ (opens right).
 
-**Check.** The focus and directrix are each three units from the vertex along the horizontal axis, as required by $p=3$.
+- vertex $(h,k)=\boxed{(-2,1)}$;
+- focus $(h+p,k)=\boxed{(1,1)}$;
+- directrix $x=h-p$, i.e. $\boxed{x=-5}$.
+
+## 4. Verification and Consistency Checks
+
+Take a point of the parabola: $x=1$ gives $(y-1)^2=36$, so $(1,7)$ lies on it. Its distance to the focus $(1,1)$ is $6$, and its distance to the directrix is $1-(-5)=6$ ✓. The vertex lies midway between the focus and the directrix: $\frac{1+(-5)}2=-2$ ✓.

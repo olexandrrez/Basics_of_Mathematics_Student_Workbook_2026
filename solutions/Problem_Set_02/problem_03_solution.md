@@ -1,19 +1,28 @@
-# Problem 3: Cramer's Rule for a 2×2 System
+# Problem 3 — Solution
 
-## Problem
+## 1. Problem Statement
 
 Solve
 $$\begin{cases}2x+y=7,\\x-y=2\end{cases}$$
 using Cramer's rule. Check the condition for using the rule.
 
-## Worked Solution
+## 2. Theoretical Background and Concepts
 
-The coefficient matrix is $A=\begin{pmatrix}2&1\\1&-1\end{pmatrix}$, whose determinant is
-$$\Delta=2(-1)-1(1)=-3\ne0.$$
-Thus the system has a unique solution and Cramer's rule applies. Replacing the first column with the constants gives
-$$\Delta_x=\det\begin{pmatrix}7&1\\2&-1\end{pmatrix}=-7-2=-9,$$
-so $x=\Delta_x/\Delta=3$. Replacing the second column gives
-$$\Delta_y=\det\begin{pmatrix}2&7\\1&2\end{pmatrix}=4-7=-3,$$
-so $y=\Delta_y/\Delta=1$.
+**Cramer's rule** applies to a square system $AX=b$ with $\Delta=\det A\neq0$; then the solution is unique and
+$$x_i=\frac{\Delta_i}{\Delta},$$
+where $\Delta_i$ is the determinant of $A$ with column $i$ replaced by the column of constants $b$.
 
-**Answer and check:** $(x,y)=\boxed{(3,1)}$. Substitution yields $2(3)+1=7$ and $3-1=2$.
+## 3. Detailed Step-by-Step Solution
+
+Coefficient matrix and condition:
+$$A=\begin{pmatrix}2&1\\1&-1\end{pmatrix},\qquad\Delta=2(-1)-1\cdot1=-3\neq0,$$
+so the rule is applicable and the solution is unique.
+
+$$\Delta_x=\begin{vmatrix}7&1\\2&-1\end{vmatrix}=-7-2=-9,\qquad x=\frac{-9}{-3}=3.$$
+$$\Delta_y=\begin{vmatrix}2&7\\1&2\end{vmatrix}=4-7=-3,\qquad y=\frac{-3}{-3}=1.$$
+
+**Answer:** $(x,y)=\boxed{(3,1)}$.
+
+## 4. Verification and Consistency Checks
+
+Substitution: $2(3)+1=7$ ✓ and $3-1=2$ ✓. Independent check by elimination: adding the equations gives $3x=9$, so $x=3$, and then $y=x-2=1$. Both methods agree.

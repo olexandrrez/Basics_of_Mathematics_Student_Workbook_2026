@@ -1,15 +1,22 @@
-# Problem 7: Intersection of an Ellipse and a Line
+# Problem 7 — Solution
 
-## Problem
+## 1. Problem Statement
 
 Find the intersection points of the ellipse and line
 $$\frac{x^2}{4}+y^2=1,\qquad y=\frac{x}{2}.$$
 
-## Worked Solution
+## 2. Theoretical Background and Concepts
 
-Substitute the line equation into the ellipse. Since $y=x/2$, we have $y^2=x^2/4$, so
-$$\frac{x^2}{4}+\frac{x^2}{4}=1\quad\Longrightarrow\quad\frac{x^2}{2}=1\quad\Longrightarrow\quad x^2=2.$$
-Thus $x=\pm\sqrt2$. Using $y=x/2$, the matching $y$-coordinates have the same signs:
-$$\boxed{\left(\sqrt2,\frac{\sqrt2}{2}\right),\quad\left(-\sqrt2,-\frac{\sqrt2}{2}\right)}.$$
+Intersection points of a curve and a line are the common solutions of their equations. Substituting the line into a second-degree equation gives a quadratic equation in one variable: two real roots mean the line is a secant, a double root means it is tangent, and no real roots mean it misses the curve.
 
-**Check.** At either point $y^2=x^2/4=1/2$, so $x^2/4+y^2=1/2+1/2=1$, and both also satisfy $y=x/2$.
+## 3. Detailed Step-by-Step Solution
+
+Substitute $y=\frac x2$, so $y^2=\frac{x^2}4$:
+$$\frac{x^2}{4}+\frac{x^2}{4}=1\ \Longrightarrow\ \frac{x^2}{2}=1\ \Longrightarrow\ x^2=2\ \Longrightarrow\ x=\pm\sqrt2.$$
+With $y=\frac x2$:
+$$\boxed{\left(\sqrt2,\tfrac{\sqrt2}{2}\right)\ \text{and}\ \left(-\sqrt2,-\tfrac{\sqrt2}{2}\right)}.$$
+There are two distinct roots, so the line is a secant.
+
+## 4. Verification and Consistency Checks
+
+At either point $\frac{x^2}4=\frac12$ and $y^2=\frac12$, so $\frac12+\frac12=1$ ✓, and $y=x/2$ holds by construction ✓. The line passes through the centre of the ellipse, so the two intersection points are symmetric with respect to the origin, as found.

@@ -1,21 +1,34 @@
-# Problem 5: Matrix Classifications
+# Problem 5 — Solution
 
-## Problem
+## 1. Problem Statement
 
 Classify
 $$D=\begin{pmatrix}3&0\\0&3\end{pmatrix},\quad S=\begin{pmatrix}1&-2\\-2&5\end{pmatrix},\quad K=\begin{pmatrix}0&4\\-4&0\end{pmatrix}$$
-as diagonal, scalar, symmetric, and/or skew-symmetric; more than one label may apply. Also classify
+as diagonal, scalar, symmetric and/or skew-symmetric; more than one label may apply. Also classify
 $$T=\begin{pmatrix}2&1\\0&3\end{pmatrix},\qquad I_2,\qquad 0_{2\times3}$$
-as triangular, identity, or zero matrices, stating their dimensions.
+as triangular, identity or zero matrices, stating their dimensions.
 
-## Worked Solution
+## 2. Theoretical Background and Concepts
 
-A diagonal matrix has zero entries off the main diagonal; a scalar matrix is a scalar multiple of the identity. A matrix is symmetric when its transpose equals itself, and skew-symmetric when its transpose is its negative.
+For a square matrix $M=(m_{ij})$:
+- **diagonal**: $m_{ij}=0$ for $i\ne j$;
+- **scalar**: $M=kI$ (diagonal with all diagonal entries equal);
+- **symmetric**: $M^T=M$, i.e. $m_{ij}=m_{ji}$;
+- **skew-symmetric**: $M^T=-M$, i.e. $m_{ij}=-m_{ji}$; in particular the diagonal entries must be $0$;
+- **upper (lower) triangular**: all entries below (above) the main diagonal are $0$;
+- **identity** $I_n$: diagonal with ones on the diagonal.
 
-- $D=3I_2$ is diagonal, scalar, and symmetric. It is not skew-symmetric, since its nonzero diagonal entries cannot equal their own negatives.
-- $S^T=S$, because the two off-diagonal entries are both $-2$. Thus $S$ is symmetric. It is neither diagonal nor scalar, and it is not skew-symmetric (its diagonal entries are nonzero).
-- $K^T=\begin{pmatrix}0&-4\\4&0\end{pmatrix}=-K$, so $K$ is skew-symmetric. It is not diagonal, scalar, or symmetric.
+A **zero matrix** $0_{m\times n}$ has every entry $0$ and can be of any size. The triangular and identity labels apply only to square matrices.
 
-For the remaining matrices, $T$ is $2\times2$ and has zeros below the diagonal, so it is upper triangular. It is not lower triangular because its upper-right entry is $1$. The matrix $I_2=\begin{pmatrix}1&0\\0&1\end{pmatrix}$ is the $2\times2$ identity; it is also diagonal and both upper and lower triangular. Finally, $0_{2\times3}$ is the $2\times3$ zero matrix; it is not an identity matrix, and the usual triangular classification applies to square matrices, so it is not called triangular.
+## 3. Detailed Step-by-Step Solution
 
-**Check.** The transpose tests distinguish symmetric from skew-symmetric matrices, while the sizes and locations of zero entries establish the remaining classifications.
+- $D=3I_2$: off-diagonal entries are $0$, diagonal entries are equal. $D$ is **diagonal, scalar and symmetric**. It is not skew-symmetric because its diagonal entries are nonzero.
+- $S$: $s_{12}=s_{21}=-2$, so $S^T=S$ and $S$ is **symmetric**. It is not diagonal (nonzero off-diagonal entries), hence not scalar, and not skew-symmetric (nonzero diagonal).
+- $K$: $K^T=\begin{pmatrix}0&-4\\4&0\end{pmatrix}=-K$, so $K$ is **skew-symmetric**. It is not diagonal, not scalar and not symmetric ($4\neq-4$).
+- $T$ ($2\times2$): the entry below the diagonal is $0$, so $T$ is **upper triangular**. It is not lower triangular because $t_{12}=1\neq0$.
+- $I_2=\begin{pmatrix}1&0\\0&1\end{pmatrix}$ ($2\times2$): the **identity** matrix. It is also diagonal, scalar, symmetric and both upper and lower triangular.
+- $0_{2\times3}$ ($2\times3$): the **zero matrix**. It is not square, so it is neither an identity nor a triangular matrix.
+
+## 4. Verification and Consistency Checks
+
+The transpose tests were done explicitly: $D^T=D$, $S^T=S$, $K^T=-K$. A matrix that is both symmetric and skew-symmetric must be zero ($M=-M$), so no nonzero matrix here could carry both labels — consistent with the results. Every scalar matrix is diagonal, and every diagonal matrix is symmetric, which matches the chain of labels found for $D$ and $I_2$.

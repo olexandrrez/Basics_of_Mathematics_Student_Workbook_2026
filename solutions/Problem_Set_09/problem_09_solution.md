@@ -10,7 +10,7 @@ The differential is $dy=f'(x_0)dx$, giving the linear change predicted by the ta
 
 ## 3. Detailed Step-by-Step Solution
 
-Here $f(9)=3$ and $f\'(x)=1/(2\sqrt{x})$, so $f\'(9)=1/6$. The tangent-line approximation at x=9 is
+Here $f(9)=3$ and $f'(x)=1/(2\sqrt{x})$, so $f'(9)=1/6$. The tangent-line approximation at x=9 is
 $$
 y\approx 3+\frac16(x-9).
 $$

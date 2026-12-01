@@ -12,11 +12,11 @@ Treat y as a differentiable function of x and implicitly differentiate both side
 
 Differentiate term by term:
 $$
-2x+(x y\'+y)+2y y\'=0.
+2x+(x y'+y)+2y y'=0.
 $$
-Collect the y\' terms and solve:
+Collect the y' terms and solve:
 $$
-(x+2y)y\'=-(2x+y),\qquad
+(x+2y)y'=-(2x+y),\qquad
 \frac{dy}{dx}=-\frac{2x+y}{x+2y}.
 $$
 At (1,2), the slope is $-4/5$. The tangent line is

@@ -10,9 +10,9 @@ For a product $u(x)v(x)$, the product rule is $(uv)'=u'v+uv'$. Here the polynomi
 
 ## 3. Detailed Step-by-Step Solution
 
-Set $u=x^2+1$ and $v=e^x$. Then $u\'=2x$ and $v\'=e^x$. Applying the product rule,
+Set $u=x^2+1$ and $v=e^x$. Then $u'=2x$ and $v'=e^x$. Applying the product rule,
 $$
-f\'(x)=2xe^x+(x^2+1)e^x=e^x(x^2+2x+1)=e^x(x+1)^2.
+f'(x)=2xe^x+(x^2+1)e^x=e^x(x^2+2x+1)=e^x(x+1)^2.
 $$
 ## 4. Verification and Consistency Checks
 

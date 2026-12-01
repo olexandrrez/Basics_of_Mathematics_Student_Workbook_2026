@@ -16,7 +16,7 @@ $$
 $$
 Substitute back and multiply:
 $$
-f\'(x)=\cos((x^2+1)^3)\cdot3(x^2+1)^2\cdot2x
+f'(x)=\cos((x^2+1)^3)\cdot3(x^2+1)^2\cdot2x
 =6x(x^2+1)^2\cos((x^2+1)^3).
 $$
 ## 4. Verification and Consistency Checks

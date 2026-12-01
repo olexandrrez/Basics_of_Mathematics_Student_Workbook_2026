@@ -32,7 +32,7 @@
 <path class="grid" d="M120,100H510"/>
 <path class="grid" d="M120,70H510"/>
 <path class="grid" d="M120,40H510"/>
-<path class="axis" d="M120,250H510 M270,40V490"/><text x="502" y="244">x</text><text x="276" y="52">y</text>
+<path class="axis" d="M120,250H510 M270,40V490"/><text x="502" y="268">x</text><text x="276" y="52">y</text>
 <g clip-path="url(#plot)"><circle class="circle" cx="300" cy="310" r="150"/><path class="tangent" d="M120,-12.5 L510,280.0"/><path class="radius" d="M300,310 L390,190"/><path d="M408,203 l9,-12 l12,9" fill="none" stroke="#39465e" stroke-width="1.5"/></g>
 <circle class="point" cx="300.0" cy="310.0" r="4.5"/><text x="307.0" y="303.0">C (1,−2)</text>
 <circle class="point" cx="390.0" cy="190.0" r="4.5"/><text x="397.0" y="183.0">P (4,2)</text>
